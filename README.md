@@ -29,6 +29,3 @@ stays univariate, with wide intervals.
 
 Python 3.13 with pandas, numpy, matplotlib and statsmodels 0.14. Run the notebooks
 from the repository root, since they read from `data/` and import from `src/`.
-
-The scripts in `checks/` verify specific claims made in the paper. Run them from the
-root as well, for example `python checks/checks_mase_horizon.py`.
