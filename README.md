@@ -4,7 +4,7 @@ Forecasting Singapore's resident population and the Category A COE premium.
 
 A self-directed time series project, built with *Forecasting:
 Principles and Practice* by Hyndman and Athanasopoulos as the reference. The full write-up 
-is in `Project2026_COE Forecasting.pdf`.
+is in `COE-forecasting(v3).pdf`.
 
 ## What is here
 
